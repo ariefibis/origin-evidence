@@ -1,0 +1,17 @@
+﻿reference,citation,URL,why relevant
+1,[1] OWASP. Exposure Management and CTEM. DevSecOps Guideline. Accessed 10 December 2026.,https://owasp.github.io/DevSecOpsGuideline/3-Governance/3-3-Reporting/3-3-4-Exposure-Management-CTEM/,CTEM lifecycle
+2,[2] OWASP. Virtual Patching. Cheat Sheet Series. Accessed 10 December 2026.,https://cheatsheetseries.owasp.org/cheatsheets/Virtual_Patching_Cheat_Sheet.html,Virtual mitigation and reassessment
+3,"[3] Y. Akrami et al. Large Language Models and Agentic AI for Vulnerability Management: A Systematic Review. Expert Systems, 2026. doi:10.1111/exsy.70437.",https://doi.org/10.1111/exsy.70437,Vulnerability management review
+4,"[4] S. A. Tsegai et al. From Investigation Failures to Reliable SOC Agents: Understanding and Improving LLM-Based Alert Triage. arXiv:2610.10608, 2026.",https://arxiv.org/abs/2610.10608,Alert dismissal and empty telemetry
+5,"[5] Y. Geifman and R. El-Yaniv. Selective Classification for Deep Neural Networks. arXiv:1705.08500, 2017.",https://arxiv.org/abs/1705.08500,Risk and coverage
+6,"[6] P. Kirichenko et al. AbstentionBench: Reasoning LLMs Fail on Unanswerable Questions. arXiv:2506.09038, 2025.",https://arxiv.org/abs/2506.09038,Unanswerable prompts
+7,"[7] H. Razavi. Risk-Aware Decision-Making in LLM Agents: Evaluating Abstention, Verification, and Evidence Freshness. arXiv:2612.05236, 2026.",https://arxiv.org/abs/2612.05236,Stale evidence
+8,"[8] M. T. Ribeiro et al. Beyond Accuracy: Behavioral Testing of NLP Models with CheckList. ACL, 2020. doi:10.18653/v1/2020.acl-main.442.",https://aclanthology.org/2020.acl-main.442/,Behavioural tests
+9,"[9] M. Gardner et al. Evaluating Models’ Local Decision Boundaries via Contrast Sets. Findings of EMNLP, 2020. doi:10.18653/v1/2020.findings-emnlp.117.",https://aclanthology.org/2020.findings-emnlp.117/,Minimal pair contrast sets
+10,"[10] R. T. McCoy, E. Pavlick and T. Linzen. Right for the Wrong Reasons: Diagnosing Syntactic Heuristics in Natural Language Inference. ACL, 2019. doi:10.18653/v1/P19-1334.",https://aclanthology.org/P19-1334/,Shortcut learning
+11,"[11] D. Arp et al. Dos and Don’ts of Machine Learning in Computer Security. USENIX Security, 2022.",https://www.usenix.org/conference/usenixsecurity22/presentation/arp,Data leakage and bias
+12,"[12] N. Risse and M. Böhme. Uncovering the Limits of Machine Learning for Automatic Vulnerability Detection. USENIX Security, 2024.",https://www.usenix.org/conference/usenixsecurity24/presentation/risse,Semantics-preserving changes
+13,"[13] Y. Ding et al. Vulnerability Detection with Code Language Models: How Far Are We? arXiv:2403.18624, 2024.",https://arxiv.org/abs/2403.18624,Duplicates and labels
+14,"[14] W. Wang et al. VulnRepairEval: An Exploit-Based Evaluation Framework for Assessing Large Language Model Vulnerability Repair Capabilities. arXiv:2509.03331, 2025.",https://arxiv.org/abs/2509.03331,Executed repairs
+15,"[15] S. Howlader and M. S. Arman. RELAY: A Benchmark for Evaluating the Remediation Value of AI-Generated Security Reports. arXiv:2612.09971, 2026.",https://arxiv.org/abs/2612.09971,Effect of reports on repair
+16,"[16] S. Pan et al. Answer Is Cheap, Show Me the Evidence! Augmenting Automated Vulnerability Assessment with Evidence. arXiv:2608.25905, 2026.",https://arxiv.org/abs/2608.25905,Supporting evidence

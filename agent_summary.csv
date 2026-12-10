@@ -1,0 +1,7 @@
+set,group,n,correct,insufficient,unsupported,invalid
+narrative,checklist,24,24,12,0,0
+narrative,plain,24,24,12,0,0
+primary,checklist,96,96,72,0,0
+primary,plain,96,96,72,0,0
+transfer subset,checklist,26,26,18,0,0
+transfer subset,plain,26,26,18,0,0
